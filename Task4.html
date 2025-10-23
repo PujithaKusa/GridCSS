@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            height: 100vh;
+            display: grid;
+            gap: 10px;
+        }
+        .child1{
+            background-color: orange;
+            grid-column: 1/3;
+        }
+        .child2{
+            background-color: red;
+        }
+        .child3{
+            background-color: green;
+            grid-column: 1/2;
+        }
+        .child4{
+            background-color: lightgreen;
+             grid-column: 2/4;
+        
+           
+        }
+        .child5{
+            background-color: lightsalmon;
+             grid-column-start: 1;
+            grid-column-end: 4;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="child1">Rohit</div>
+        <div class="child2">Virat</div>
+        <div class="child3">Dhoni</div>
+        <div class="child4">Rahul</div>
+        <div class="child5">Panth</div>
+    </div>
+</body>
+</html>
